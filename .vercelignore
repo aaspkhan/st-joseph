@@ -1,0 +1,25 @@
+# Ignore everything except build/web
+.dart_tool/
+.idea/
+android/
+ios/
+windows/
+macos/
+linux/
+lib/
+test/
+tool/
+web/
+assets/
+build/app/
+build/ios/
+build/windows/
+build/macos/
+build/linux/
+build/flx/
+build/snapshot/
+*.sql
+*.iml
+pubspec.*
+README.md
+analysis_options.yaml
